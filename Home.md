@@ -2,6 +2,7 @@ Welcome to the nx-libs wiki!
 
 Dependencies for the git version on Ubuntu:
 
+    pkg-config
     autoconf
     libx11-dev
     g++
